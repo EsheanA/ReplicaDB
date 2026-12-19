@@ -1,0 +1,5 @@
+/replicadb
+/replicadb-*
+*.dSYM/
+__pycache__/
+.DS_Store
