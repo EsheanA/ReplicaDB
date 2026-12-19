@@ -17,3 +17,7 @@ demo: replicadb
 
 clean:
 	rm -f replicadb
+
+.PHONY: bench
+bench: replicadb
+	$(PYTHON) bench/recovery.py
